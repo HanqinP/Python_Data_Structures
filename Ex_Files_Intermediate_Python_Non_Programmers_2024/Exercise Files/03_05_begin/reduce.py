@@ -8,7 +8,10 @@ class Student:
 
 students = [Student("Joe", 0.46), Student("Amy", 0.72), Student("Mark", 0.88), Student("Zach", 0.75), Student("Jane", 0.84), Student("Sarah", 0.63)]
 
+from functools import reduce
 
+reduce_total = reduce(lambda total, student:total + student.score, students,0)
+print(round(reduce_total/len(students),2))
 
 
 
